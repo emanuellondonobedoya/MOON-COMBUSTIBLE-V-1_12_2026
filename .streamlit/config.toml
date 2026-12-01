@@ -1,1 +1,23 @@
+[server]
+# Fotos de soportes y archivos de facturación: máximo 25 MB (vision_ocr también lo valida)
+maxUploadSize = 25
+enableXsrfProtection = true
+
+[client]
+# En producción no se muestran trazas internas al usuario (solo en la consola del servidor)
+showErrorDetails = "type"
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+# Tema claro SIEMPRE (aunque el computador o el celular estén en modo oscuro): evita textos claros sobre fondos claros.
+base = "light"
+primaryColor = "#0B1D33"
+backgroundColor = "#F3F6FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#14243A"
+borderColor = "#DCE4EE"
+font = "sans-serif"
 
